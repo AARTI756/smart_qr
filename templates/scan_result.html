@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Scan Result{% endblock %}
+{% block content %}
+<div class="card p-4 text-center mx-auto" style="max-width: 500px;">
+    <h3 class="mb-3">QR Scan Result</h3>
+    <p class="alert alert-success">{{ data }}</p>
+    <a href="/scan_camera" class="btn btn-primary w-100">Scan Another</a>
+</div>
+{% endblock %}
