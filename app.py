@@ -180,8 +180,8 @@ def scan_camera():
         # Just plain text
         return render_template("scan_result.html", data=content)
 
-    
+
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000, debug=True)
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)))
 with app.app_context():
     db.create_all()
